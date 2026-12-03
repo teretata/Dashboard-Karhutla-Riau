@@ -1,0 +1,13 @@
+Kabupaten;Jumlah_Hotspot;Local_Moran_Ii;E_Ii;Var_Ii;Z_Score;P_Value;Kategori_LISA
+Bengkalis;1299;0.1049;-0.0019;0.004;16.808;0.0928;High-High (Hotspot Cluster)
+Dumai;1662;0.8248;-0.0469;0.2413;17.747;0.076;High-High (Hotspot Cluster)
+Indragiri Hilir;1159;-0.0536;-5,00E-04;0.0028;-10.075;0.3137;Low-High (Outlier)
+Indragiri Hulu;1673;-0.1063;-0.0492;0.1496;-0.1477;0.8825;High-Low (Outlier)
+Kampar;834;0.2566;-0.0314;0.0438;13.763;0.1687;Low-Low (Coldspot Cluster)
+Kepulauan Meranti;633;0;0;0;NA;NA;Low-Low (Coldspot Cluster)
+Kuantan Singingi;542;-0.2926;-0.0999;0.2877;-0.3593;0.7194;Low-High (Outlier)
+Pekanbaru;42;0.1149;-0.3067;0.6804;0.5111;0.6093;Low-Low (Coldspot Cluster)
+Pelalawan;1644;-0.3566;-0.0432;0.0414;-15.405;0.1234;High-Low (Outlier)
+Rokan Hilir;2571;0.8359;-0.4209;0.78;1.423;0.1547;High-High (Hotspot Cluster)
+Rokan Hulu;1398;0.1071;-0.0083;0.0172;0.8788;0.3795;High-High (Hotspot Cluster)
+Siak;1023;0.0746;-0.0076;0.0109;0.7874;0.431;Low-Low (Coldspot Cluster)
