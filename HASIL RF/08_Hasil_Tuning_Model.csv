@@ -1,0 +1,76 @@
+﻿Model,Fitur,max_depth,min_samples_leaf,n_estimators,PR-AUC_validasi
+Model 3 - Lingkungan + Temporal 1 & 2 hari,"['NDVI', 'curah_hujan', 'lag_1', 'lag_2']",5.0,8,500,0.4078532858497501
+Model 3 - Lingkungan + Temporal 1 & 2 hari,"['NDVI', 'curah_hujan', 'lag_1', 'lag_2']",5.0,4,500,0.40760331758593654
+Model 3 - Lingkungan + Temporal 1 & 2 hari,"['NDVI', 'curah_hujan', 'lag_1', 'lag_2']",5.0,1,500,0.4066034038473701
+Model 3 - Lingkungan + Temporal 1 & 2 hari,"['NDVI', 'curah_hujan', 'lag_1', 'lag_2']",5.0,2,500,0.4065036298303367
+Model 3 - Lingkungan + Temporal 1 & 2 hari,"['NDVI', 'curah_hujan', 'lag_1', 'lag_2']",5.0,6,500,0.4064765713910975
+Model 2 - Lingkungan + Temporal 1 hari,"['NDVI', 'curah_hujan', 'lag_1']",5.0,2,500,0.3871664746462446
+Model 2 - Lingkungan + Temporal 1 hari,"['NDVI', 'curah_hujan', 'lag_1']",5.0,1,500,0.3870473217023497
+Model 2 - Lingkungan + Temporal 1 hari,"['NDVI', 'curah_hujan', 'lag_1']",5.0,8,500,0.38547192389251606
+Model 2 - Lingkungan + Temporal 1 hari,"['NDVI', 'curah_hujan', 'lag_1']",5.0,4,500,0.3849498582628179
+Model 2 - Lingkungan + Temporal 1 hari,"['NDVI', 'curah_hujan', 'lag_1']",5.0,6,500,0.38450426799835635
+Model 3 - Lingkungan + Temporal 1 & 2 hari,"['NDVI', 'curah_hujan', 'lag_1', 'lag_2']",10.0,8,500,0.3830026889417991
+Model 3 - Lingkungan + Temporal 1 & 2 hari,"['NDVI', 'curah_hujan', 'lag_1', 'lag_2']",10.0,6,500,0.38057051712215867
+Model 3 - Lingkungan + Temporal 1 & 2 hari,"['NDVI', 'curah_hujan', 'lag_1', 'lag_2']",10.0,4,500,0.3777210119354258
+Model 3 - Lingkungan + Temporal 1 & 2 hari,"['NDVI', 'curah_hujan', 'lag_1', 'lag_2']",10.0,2,500,0.3734300960210624
+Model 3 - Lingkungan + Temporal 1 & 2 hari,"['NDVI', 'curah_hujan', 'lag_1', 'lag_2']",15.0,8,500,0.3709314653220785
+Model 3 - Lingkungan + Temporal 1 & 2 hari,"['NDVI', 'curah_hujan', 'lag_1', 'lag_2']",10.0,1,500,0.37010085919381497
+Model 3 - Lingkungan + Temporal 1 & 2 hari,"['NDVI', 'curah_hujan', 'lag_1', 'lag_2']",20.0,8,500,0.36961466778981844
+Model 3 - Lingkungan + Temporal 1 & 2 hari,"['NDVI', 'curah_hujan', 'lag_1', 'lag_2']",,8,500,0.368780531348067
+Model 3 - Lingkungan + Temporal 1 & 2 hari,"['NDVI', 'curah_hujan', 'lag_1', 'lag_2']",15.0,6,500,0.36658886516982236
+Model 2 - Lingkungan + Temporal 1 hari,"['NDVI', 'curah_hujan', 'lag_1']",10.0,8,500,0.3638625450702434
+Model 3 - Lingkungan + Temporal 1 & 2 hari,"['NDVI', 'curah_hujan', 'lag_1', 'lag_2']",,6,500,0.3637629783679919
+Model 2 - Lingkungan + Temporal 1 hari,"['NDVI', 'curah_hujan', 'lag_1']",10.0,4,500,0.36341395695577733
+Model 3 - Lingkungan + Temporal 1 & 2 hari,"['NDVI', 'curah_hujan', 'lag_1', 'lag_2']",20.0,6,500,0.36330139105942155
+Model 2 - Lingkungan + Temporal 1 hari,"['NDVI', 'curah_hujan', 'lag_1']",10.0,6,500,0.3627091258315097
+Model 2 - Lingkungan + Temporal 1 hari,"['NDVI', 'curah_hujan', 'lag_1']",10.0,2,500,0.3621353078274928
+Model 2 - Lingkungan + Temporal 1 hari,"['NDVI', 'curah_hujan', 'lag_1']",10.0,1,500,0.36203949099726623
+Model 3 - Lingkungan + Temporal 1 & 2 hari,"['NDVI', 'curah_hujan', 'lag_1', 'lag_2']",15.0,4,500,0.3581884553033709
+Model 3 - Lingkungan + Temporal 1 & 2 hari,"['NDVI', 'curah_hujan', 'lag_1', 'lag_2']",20.0,4,500,0.3535046040247545
+Model 3 - Lingkungan + Temporal 1 & 2 hari,"['NDVI', 'curah_hujan', 'lag_1', 'lag_2']",,4,500,0.35314095883720115
+Model 2 - Lingkungan + Temporal 1 hari,"['NDVI', 'curah_hujan', 'lag_1']",15.0,8,500,0.3510998642799176
+Model 2 - Lingkungan + Temporal 1 hari,"['NDVI', 'curah_hujan', 'lag_1']",20.0,8,500,0.34877698370038157
+Model 2 - Lingkungan + Temporal 1 hari,"['NDVI', 'curah_hujan', 'lag_1']",,8,500,0.34773308620727233
+Model 2 - Lingkungan + Temporal 1 hari,"['NDVI', 'curah_hujan', 'lag_1']",15.0,6,500,0.34737515032574345
+Model 2 - Lingkungan + Temporal 1 hari,"['NDVI', 'curah_hujan', 'lag_1']",20.0,6,500,0.34362305632015405
+Model 3 - Lingkungan + Temporal 1 & 2 hari,"['NDVI', 'curah_hujan', 'lag_1', 'lag_2']",15.0,2,500,0.34362093151534956
+Model 2 - Lingkungan + Temporal 1 hari,"['NDVI', 'curah_hujan', 'lag_1']",15.0,4,500,0.3432412945279052
+Model 2 - Lingkungan + Temporal 1 hari,"['NDVI', 'curah_hujan', 'lag_1']",,6,500,0.34268299318200796
+Model 2 - Lingkungan + Temporal 1 hari,"['NDVI', 'curah_hujan', 'lag_1']",15.0,2,500,0.3370874876203225
+Model 2 - Lingkungan + Temporal 1 hari,"['NDVI', 'curah_hujan', 'lag_1']",20.0,4,500,0.33661440055203184
+Model 2 - Lingkungan + Temporal 1 hari,"['NDVI', 'curah_hujan', 'lag_1']",,4,500,0.3352799803563279
+Model 3 - Lingkungan + Temporal 1 & 2 hari,"['NDVI', 'curah_hujan', 'lag_1', 'lag_2']",20.0,2,500,0.33465328435185926
+Model 3 - Lingkungan + Temporal 1 & 2 hari,"['NDVI', 'curah_hujan', 'lag_1', 'lag_2']",15.0,1,500,0.3338048716244556
+Model 3 - Lingkungan + Temporal 1 & 2 hari,"['NDVI', 'curah_hujan', 'lag_1', 'lag_2']",,2,500,0.3335712447809937
+Model 2 - Lingkungan + Temporal 1 hari,"['NDVI', 'curah_hujan', 'lag_1']",15.0,1,500,0.32819130073865854
+Model 2 - Lingkungan + Temporal 1 hari,"['NDVI', 'curah_hujan', 'lag_1']",20.0,2,500,0.32313817012223744
+Model 2 - Lingkungan + Temporal 1 hari,"['NDVI', 'curah_hujan', 'lag_1']",,2,500,0.3221264943613577
+Model 3 - Lingkungan + Temporal 1 & 2 hari,"['NDVI', 'curah_hujan', 'lag_1', 'lag_2']",20.0,1,500,0.31588727201997424
+Model 3 - Lingkungan + Temporal 1 & 2 hari,"['NDVI', 'curah_hujan', 'lag_1', 'lag_2']",,1,500,0.3133538847029901
+Model 2 - Lingkungan + Temporal 1 hari,"['NDVI', 'curah_hujan', 'lag_1']",20.0,1,500,0.30795129000969546
+Model 2 - Lingkungan + Temporal 1 hari,"['NDVI', 'curah_hujan', 'lag_1']",,1,500,0.3016000853044507
+Model 1 - Lingkungan,"['NDVI', 'curah_hujan']",5.0,1,500,0.27884839672008976
+Model 1 - Lingkungan,"['NDVI', 'curah_hujan']",5.0,8,500,0.2787871234891835
+Model 1 - Lingkungan,"['NDVI', 'curah_hujan']",5.0,4,500,0.27877412050634554
+Model 1 - Lingkungan,"['NDVI', 'curah_hujan']",5.0,2,500,0.278745472357069
+Model 1 - Lingkungan,"['NDVI', 'curah_hujan']",5.0,6,500,0.2783601943313476
+Model 1 - Lingkungan,"['NDVI', 'curah_hujan']",10.0,8,500,0.26971452822935055
+Model 1 - Lingkungan,"['NDVI', 'curah_hujan']",10.0,6,500,0.2692115768834033
+Model 1 - Lingkungan,"['NDVI', 'curah_hujan']",10.0,4,500,0.2685180216649175
+Model 1 - Lingkungan,"['NDVI', 'curah_hujan']",10.0,1,500,0.26836158174945834
+Model 1 - Lingkungan,"['NDVI', 'curah_hujan']",10.0,2,500,0.26695540177384347
+Model 1 - Lingkungan,"['NDVI', 'curah_hujan']",15.0,8,500,0.2576717978803681
+Model 1 - Lingkungan,"['NDVI', 'curah_hujan']",15.0,6,500,0.2575711958338595
+Model 1 - Lingkungan,"['NDVI', 'curah_hujan']",,8,500,0.2554242286024585
+Model 1 - Lingkungan,"['NDVI', 'curah_hujan']",20.0,8,500,0.2554156900024784
+Model 1 - Lingkungan,"['NDVI', 'curah_hujan']",20.0,6,500,0.2535668692970903
+Model 1 - Lingkungan,"['NDVI', 'curah_hujan']",,6,500,0.2532786456983518
+Model 1 - Lingkungan,"['NDVI', 'curah_hujan']",15.0,4,500,0.25238065342790666
+Model 1 - Lingkungan,"['NDVI', 'curah_hujan']",15.0,2,500,0.24628674318868565
+Model 1 - Lingkungan,"['NDVI', 'curah_hujan']",20.0,4,500,0.24625217042297687
+Model 1 - Lingkungan,"['NDVI', 'curah_hujan']",,4,500,0.24612668778818222
+Model 1 - Lingkungan,"['NDVI', 'curah_hujan']",15.0,1,500,0.24022627298136406
+Model 1 - Lingkungan,"['NDVI', 'curah_hujan']",20.0,2,500,0.2371220409618333
+Model 1 - Lingkungan,"['NDVI', 'curah_hujan']",,2,500,0.2340558638756495
+Model 1 - Lingkungan,"['NDVI', 'curah_hujan']",20.0,1,500,0.22642013131013478
+Model 1 - Lingkungan,"['NDVI', 'curah_hujan']",,1,500,0.22489708443971812

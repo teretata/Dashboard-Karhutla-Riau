@@ -1,0 +1,4 @@
+﻿Model,Fitur,max_depth,min_samples_leaf,n_estimators,PR-AUC_validasi
+Model 3 - Lingkungan + Temporal 1 & 2 hari,"['NDVI', 'curah_hujan', 'lag_1', 'lag_2']",5.0,8,500,0.4078532858497501
+Model 2 - Lingkungan + Temporal 1 hari,"['NDVI', 'curah_hujan', 'lag_1']",5.0,2,500,0.3871664746462446
+Model 1 - Lingkungan,"['NDVI', 'curah_hujan']",5.0,1,500,0.27884839672008976

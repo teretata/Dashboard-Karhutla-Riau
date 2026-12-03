@@ -1,0 +1,4 @@
+﻿Model,Prediksi_Tidak_Ada_Hotspot,Prediksi_Ada_Hotspot
+Model 1 - Lingkungan,2266,2114
+Model 2 - Lingkungan + Temporal 1 hari,2769,1611
+Model 3 - Lingkungan + Temporal 1 & 2 hari,2853,1527

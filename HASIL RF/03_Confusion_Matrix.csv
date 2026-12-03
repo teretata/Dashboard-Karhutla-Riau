@@ -1,0 +1,4 @@
+﻿Model,TN,FP,FN,TP
+Model 1 - Lingkungan,2059,1527,207,587
+Model 2 - Lingkungan + Temporal 1 hari,2536,1050,233,561
+Model 3 - Lingkungan + Temporal 1 & 2 hari,2605,981,248,546
