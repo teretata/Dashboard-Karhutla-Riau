@@ -1,0 +1,13 @@
+Kabupaten;Jumlah_Hotspot;R_Obs_m;R_Exp_m;NNR_R_Ratio;Z_Score;P_Value;Pola
+Bengkalis;1299;340.43;2049.19;0.1642;NA;<2e-16;Clustered
+Dumai;1662;147.03;972.04;0.1497;NA;<2e-16;Clustered
+Kampar;834;749.94;2476.07;0.2985;NA;<2e-16;Clustered
+Kepulauan Meranti;633;300.81;1770.12;0.1671;NA;<2e-16;Clustered
+Rokan Hilir;2571;288.36;1186.33;0.2411;NA;<2e-16;Clustered
+Rokan Hulu;1398;430.34;1363.52;0.3121;NA;<2e-16;Clustered
+Siak;1023;264.06;2101.68;0.1238;NA;<2e-16;Clustered
+Indragiri Hilir;1159;673.78;2260.73;0.2944;NA;<2e-16;Clustered
+Indragiri Hulu;1673;368.41;1139.88;0.3199;NA;<2e-16;Clustered
+Pelalawan;1644;360.18;1909.25;0.1867;NA;<2e-16;Clustered
+Kuantan Singingi;542;642.26;1859.67;0.3392;NA;<2e-16;Clustered
+Pekanbaru;42;1368.39;1962.75;0.6508;NA;3.51e-06;Clustered
