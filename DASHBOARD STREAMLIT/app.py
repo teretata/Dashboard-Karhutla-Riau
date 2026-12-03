@@ -1611,7 +1611,7 @@ with tab1:
                 key=_chart_key,
                 on_select="rerun",
                 selection_mode=["points"],
-                width="stretch",
+                use_container_width=True,
                 config={"scrollZoom": True, "displaylogo": False}
             )
 
@@ -1685,7 +1685,7 @@ Wilayah ini berpotensi terdampak dari sekitarnya.<br>
         st.button(
             "↺ Reset Pilihan Wilayah",
             on_click=reset_filter,
-            width="stretch"
+            use_container_width=True
         )
 
         st.markdown("---")
@@ -1736,7 +1736,7 @@ Wilayah ini berpotensi terdampak dari sekitarnya.<br>
                     "kode_lisa": "Kategori LISA",
                     "jumlah_hotspot": "Jumlah Hotspot"
                 }),
-                width="stretch",
+                use_container_width=True,
                 height=480,
                 hide_index=True
             )
@@ -1867,7 +1867,7 @@ Wilayah ini berpotensi terdampak dari sekitarnya.<br>
         if f_nna is not None:
             st.plotly_chart(
                 f_nna,
-                width="stretch",
+                use_container_width=True,
                 config={"displayModeBar": False}
             )
         else:
@@ -1889,7 +1889,7 @@ Wilayah ini berpotensi terdampak dari sekitarnya.<br>
         if f_moran is not None:
             st.plotly_chart(
                 f_moran,
-                width="stretch",
+                use_container_width=True,
                 config={"displayModeBar": False}
             )
         else:
@@ -1953,7 +1953,7 @@ Wilayah ini berpotensi terdampak dari sekitarnya.<br>
 
             st.dataframe(
                 friendly_df(nna_view),
-                width="stretch",
+                use_container_width=True,
                 height=260,
                 hide_index=True
             )
@@ -1990,7 +1990,7 @@ Wilayah ini berpotensi terdampak dari sekitarnya.<br>
 
             st.dataframe(
                 friendly_df(lisa_view),
-                width="stretch",
+                use_container_width=True,
                 height=260,
                 hide_index=True
             )
@@ -2005,7 +2005,7 @@ Wilayah ini berpotensi terdampak dari sekitarnya.<br>
 
         st.dataframe(
             friendly_df(df_global),
-            width="stretch",
+            use_container_width=True,
             hide_index=True
         )
 
@@ -2115,7 +2115,7 @@ Wilayah ini berpotensi terdampak dari sekitarnya.<br>
 
                 st.plotly_chart(
                     style_fig(fig_trend),
-                    width="stretch"
+                    use_container_width=True
                 )
 
                 # ---------------------------------------------------------
@@ -2446,7 +2446,7 @@ with tab2:
 
     with fc2:
         st.markdown("<div style='height:1.75rem'></div>", unsafe_allow_html=True)
-        st.button("↺ Reset", on_click=rf_reset, width="stretch", key="rf_reset_btn")
+        st.button("↺ Reset", on_click=rf_reset, use_container_width=True, key="rf_reset_btn")
 
     sel_months = list(range(1, 13))   
 
@@ -2607,7 +2607,7 @@ selama proses pengembangan. Oleh karena itu, hasil evaluasi akhir difokuskan pad
 
             st.plotly_chart(
                 style_fig(fig_imp),
-                width="stretch",
+                use_container_width=True,
                 config={"displayModeBar": False}
             )
 
@@ -2713,7 +2713,7 @@ tidaknya hotspot. Pengukurannya dilakukan pada data uji 2025.
 
         st.plotly_chart(
             style_fig(fig_risk),
-            width="stretch",
+            use_container_width=True,
             config={"displayModeBar": False}
         )
 
@@ -2794,7 +2794,7 @@ tidaknya hotspot. Pengukurannya dilakukan pada data uji 2025.
 
         st.plotly_chart(
             style_fig(fig_cm),
-            width="stretch",
+            use_container_width=True,
             config={"displayModeBar": False}
         )
 
@@ -2966,7 +2966,7 @@ tiap baris.<br>
 
     st.plotly_chart(
         style_fig(fig_tr),
-        width="stretch",
+        use_container_width=True,
         config={"displayModeBar": False}
     )
 
