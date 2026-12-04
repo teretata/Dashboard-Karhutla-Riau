@@ -14,7 +14,6 @@ import numpy as np
 import pandas as pd
 import plotly.graph_objects as go
 import streamlit as st
-st.write("STREAMLIT VERSION:", st.__version__)
 
 try:
     import geopandas as gpd
